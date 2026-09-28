@@ -14,6 +14,7 @@ Navy veteran. One operator. Local-first security tools.
 - **[Moto Flash & Root Companion](https://buy.stripe.com/cNicN572pdWWev49huf7i02)** — $34 once — official OEM workflow ([repo](https://github.com/skip606/Moto-Flash-Root-Companion))
 - **[TGE Ops Agent](https://buy.stripe.com/8x228r3Qdg54biSbpCf7i01)** — $34/mo — Termux voice+text, risk-tiered ([repo](https://github.com/skip606/TGE-Ops-Agent))
 - **[Faceless Content Prompt Vault](https://buy.stripe.com/28E00j0E15qqbiS0KYf7i00)** — $15 once — ([repo](https://github.com/skip606/Prompt-Vault))
+- **[Shieldscan](https://buy.stripe.com/fZu7sL2M90665YyfFSf7i07)** — $29 once — offline security scan and findings summary
 
 Full catalog: https://github.com/skip606/TGE-SC
 
