@@ -1,21 +1,34 @@
-# R.D. Hodges — TGE SC.
+# R.D. Hodges — TGE SC
 
-Navy veteran. One operator. Local-first security tools.
+Navy veteran (BM3, Boatswain's Mate) and senior cybersecurity analyst in South Charleston, West Virginia. I build local-first, offline, no-telemetry tools — pay once, no subscriptions, nothing phones home.
 
-**Nothing phones home. Pay once (except the agent). Zip emailed after checkout.**
+**New shop:** [ko-fi.com/tgesc](https://ko-fi.com/tgesc) · **Website:** [tgescllc.pages.dev](https://tgescllc.pages.dev)
 
-[https://tgescllc.netlify.app/](https://tgescllc.netlify.app/)
+## Ten products — every one has a free Lite demo (no card)
 
-## Live products
+| Product | What it does | Full | Free Lite demo |
+|---|---|---|---|
+| SecretDex | Offline secret & credential scanner | [$29](https://ko-fi.com/s/7b4bfe01fc) | [Lite](https://ko-fi.com/s/4e6819648d) |
+| ThreatDex | Android APK permission risk scanner | [$23](https://ko-fi.com/s/8531336707) | [Lite](https://ko-fi.com/s/d52aa3f89e) |
+| Rigsmith | Dev-environment build-plan generator | [$24](https://ko-fi.com/s/68fca43adc) | [Lite](https://ko-fi.com/s/01cf79b344) |
+| Moto Flash & Root Companion | Guided Motorola OEM unlock/root | [$34](https://ko-fi.com/s/42c62a912a) | [Lite](https://ko-fi.com/s/2326198d4f) |
+| Prompt Vault | 13 advanced AI prompting techniques | [$15](https://ko-fi.com/s/a047b4d8b7) | [Lite](https://ko-fi.com/s/6f2a5a375f) |
+| WorthDex | Offline data valuation & leak scanner | [$29](https://ko-fi.com/s/469477ac79) | [Lite](https://ko-fi.com/s/3c4aa990f5) |
+| HypeDex | Viral-post coach & hook generator | [$9](https://ko-fi.com/s/85d0bc751c) | [Lite](https://ko-fi.com/s/9b91ba48d5) |
+| RealtorOS | Offline real-estate command center (CRM, pipeline, showings) | [$49](https://ko-fi.com/s/e591547fba) | [Lite](https://ko-fi.com/s/9471c664c2) |
+| TGE Ops Agent | Risk-tiered AI command agent for Termux | $34/mo | [Lite](https://ko-fi.com/s/e6c33c9e24) |
+| ShieldScan | External threat-exposure scanner | $39 | — |
 
-- **[SecretDex](https://buy.stripe.com/00w3cv2M9cSSgDcctGf7i05)** — $29 once — offline credential scanner ([repo](https://github.com/skip606/TGESC-SECRETDEX))
-- **[ThreatDex](https://buy.stripe.com/4gM14n5Yl7yyfz865if7i04)** — $23 once — offline Android APK risk score ([repo](https://github.com/skip606/ThreatDex))
-- **[Rigsmith](https://buy.stripe.com/14A9ATgCZcSS9aK79mf7i03)** — $24 once — describe the env, get a build plan ([repo](https://github.com/skip606/Rigsmith))
-- **[Moto Flash & Root Companion](https://buy.stripe.com/cNicN572pdWWev49huf7i02)** — $34 once — official OEM workflow ([repo](https://github.com/skip606/Moto-Flash-Root-Companion))
-- **[TGE Ops Agent](https://buy.stripe.com/8x228r3Qdg54biSbpCf7i01)** — $34/mo — Termux voice+text, risk-tiered ([repo](https://github.com/skip606/TGE-Ops-Agent))
-- **[Faceless Content Prompt Vault](https://buy.stripe.com/28E00j0E15qqbiS0KYf7i00)** — $15 once — ([repo](https://github.com/skip606/Prompt-Vault))
-- **[Shieldscan](https://buy.stripe.com/fZu7sL2M90665YyfFSf7i07)** — $29 once — offline security scan and findings summary
+Try a Lite demo first — free, no card, runs offline. If it earns its keep, the full version is pay-once.
 
-Full catalog: https://github.com/skip606/TGE-SC
+## License our data & graded AI tasksets
 
-Support: tgerd101010@gmail.com
+- **DataVendor:** [datavendor.ai/organizations/tge-sc](https://datavendor.ai/organizations/tge-sc) — six graded 224-task AI-agent tasksets (cybersecurity, family-office ops, Android flash & root, realtor ops, SMB helpdesk, phishing/email security) with deterministic partial-credit graders, plus licensed tool source and datasets. Synthetic data only, leakage-checked, canary-protected.
+- **Vermarco:** seller **TGE SC** (S-000976) on [vermarco.com](https://vermarco.com) — de-identified build-log, pricing, and veteran-founder datasets, pay per query.
+
+## Open source
+
+- [SecretDex-Lite](https://github.com/skip606/SecretDex-Lite) — free offline secret scanner (source public by design)
+- [RealtorOS](https://github.com/skip606/RealtorOS) — storefront & docs
+
+Questions by message or email: tgerd101010@gmail.com
